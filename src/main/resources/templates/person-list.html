@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Persons</title>
+</head>
+<body>
+
+<h2>Persons list</h2>
+
+<a th:href="@{/persons/new}">Add new</a>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+    </tr>
+
+    <tr th:each="p : ${persons}">
+        <td th:text="${p.name}"></td>
+        <td th:text="${p.age}"></td>
+        <td th:text="${p.email}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
