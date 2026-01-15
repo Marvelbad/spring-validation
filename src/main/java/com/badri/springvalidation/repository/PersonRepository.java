@@ -1,5 +1,6 @@
-package com.badri.springvalidation.person;
+package com.badri.springvalidation.repository;
 
+import com.badri.springvalidation.dto.Person;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

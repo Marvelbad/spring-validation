@@ -1,5 +1,7 @@
-package com.badri.springvalidation.person;
+package com.badri.springvalidation.controller;
 
+import com.badri.springvalidation.dto.Person;
+import com.badri.springvalidation.repository.PersonRepository;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;

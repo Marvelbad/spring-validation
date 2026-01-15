@@ -1,6 +1,7 @@
-package com.badri.springvalidation.person;
+package com.badri.springvalidation.dto;
 
 
+import com.badri.springvalidation.validation.constraint.MomIsWatching;
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -15,6 +16,7 @@ public class Person {
 
     @NotBlank(message = "Name must not be empty")
     @Size(min = 2, max = 15, message = "Name must be between 2 and 15 characters")
+    @MomIsWatching(message = "Имя содержит хуевое слово \uD83D\uDE24")
     private String name;
 
     @NotNull(message = "Age is required")
